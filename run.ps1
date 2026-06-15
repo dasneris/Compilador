@@ -1,0 +1,1 @@
+java -cp "build;lib\antlr-4.13.2-complete.jar" mini.Compiler $args
